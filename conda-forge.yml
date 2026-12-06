@@ -1,8 +1,3 @@
-workflow_settings:
-  pagefile_size:
-    - value: 10
-      os: linux
-  store_build_artifacts: false
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
@@ -17,3 +12,8 @@ provider:
   linux_ppc64le: default
   osx_arm64: default
 test: native_and_emulated
+workflow_settings:
+  pagefile_size:
+  - os: linux
+    value: 10
+  store_build_artifacts: false
