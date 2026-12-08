@@ -10,9 +10,7 @@ libfabric:
   # riscv builds only exist from v2.7+
   - "2.7"       # [riscv64]
 libpmix_devel:
-  - "5"         # [not riscv64]
-  # riscv builds only exist from v6.1+
-  - "6"         # [riscv64]
+  - "5"
 
 zip_keys:
   -
