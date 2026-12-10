@@ -6,7 +6,9 @@ mpi_type:
   - external  # [linux]
   - conda
 libfabric:
-  - "1.19"
+  - "1.19"      # [not riscv64]
+  # riscv builds only exist from v2.7+
+  - "2.7"       # [riscv64]
 libpmix_devel:
   - "5"
 
